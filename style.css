@@ -1,0 +1,43 @@
+*{
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
+body{
+    background-color: rgb(43, 43, 43);
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    gap: 30px;
+    height: 100dvh;
+}
+.mainText{
+    background-color: rgb(22, 22, 22);
+    color:azure;
+   
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 10px;
+    font-size: 30px;
+}
+.foodText{
+    background-color: orange;
+    color:azure;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 10px;
+    font-size: 50px;
+}
+.mainBtn{
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 10px;
+    font-size: 30px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.mainBtn:active{
+    transform: scale(0.8);
+}
